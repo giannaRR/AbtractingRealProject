@@ -16,3 +16,6 @@ Meanwhile, the compiled output files will be generated in the `bin` folder by de
 ## Dependency Management
 
 The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+
+here is the link for my class diagram: 
+*https://drive.google.com/file/d/1C1OwjhX96pC9fVC-lCROyNu46aHZrjZx/view?usp=sharing
